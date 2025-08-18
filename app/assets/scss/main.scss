@@ -1,0 +1,9 @@
+
+@use './fonts';
+@use './_variables.css';
+@use './_reset';
+
+body {
+  background-color: red;
+  font-family: 'PT Root UI', sans-serif;
+}
