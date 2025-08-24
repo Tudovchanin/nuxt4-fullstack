@@ -1,0 +1,7 @@
+.title {
+  color: var(--main-title);
+  font-family: inherit;
+  font-size: clamp(1rem, -0.1875rem + 5.9375vw, 3.375rem);
+  font-weight: 700;
+  line-height: 0.98;
+}

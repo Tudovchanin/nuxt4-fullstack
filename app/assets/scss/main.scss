@@ -2,8 +2,16 @@
 @use './fonts';
 @use './_variables.css';
 @use './_reset';
+@use './helpers';
+@use './transitions';
+@use './blocks/title';
+@use './blocks/table';
+@use './blocks/_slider-range.scss';
+@use './blocks/filter';
 
 body {
-  background-color: red;
+  background-color: var(--primary-color);
+  color: var(--primary-color);
   font-family: 'PT Root UI', sans-serif;
+  min-height: 102vh;
 }

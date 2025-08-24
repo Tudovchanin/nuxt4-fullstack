@@ -1,0 +1,21 @@
+
+
+:root {
+  --color-1: hsl(0, 0%, 100%);
+  --color-2: hsl(224, 68%, 13%);
+  --color-3: linear-gradient(135deg, hsla(125, 49%, 79%, 0.3), rgba(149, 208, 161, 0.3) 100%);
+  --color-4: hsl(151, 49%, 48%);
+
+  --test: hsl(132, 39%, 70%);
+
+
+
+  --primary-color:var(--color-1);
+  --primary-text: var(--color-2);
+  --primary-gradient: var(--color-3);
+
+
+  --main-title:var(--primary-text);
+
+
+}

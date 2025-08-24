@@ -1,0 +1,109 @@
+.table {
+  color: var(--primary-text);
+ 
+  
+  &__row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    border-bottom: solid 1px #0000001a;
+    width: 100%;
+    @media (max-width:1400px) {
+      display: grid;
+      grid-template-columns: auto auto auto 1fr;
+      align-items: center;
+      gap: 20px;
+      padding:16px 24px;
+      border: solid 1px #0000001a;
+      border-radius: 8px;
+      margin-bottom: 4px;
+      @media (max-width:380px) {
+        grid-template-columns: auto auto auto;
+        gap: 15px;
+        padding: 16px 12px;
+      }
+    }
+
+    &--title {
+      justify-content: start;
+      border-bottom: solid 1px #0000001a;
+      padding-left: 0;
+      margin-bottom: 0;
+
+      @media (max-width:1400px) {
+        display: flex;
+        gap: 20px;
+        padding: 12px 0 12px 0;
+        border: none;
+      }
+    }
+  }
+
+  &__column-1 {
+    min-width: 80px;
+    @media (max-width:1400px) {
+      justify-self: end;
+    }
+    @media (max-width:380px) {
+      display: none;
+    }
+  }
+
+  &__column-2 {
+    min-width: 281px;
+    @media (max-width:380px) {
+      min-width: initial;
+    }
+  }
+
+  &__column {
+    min-width: 120px;
+  }
+
+  &__cell {
+    padding-top: 16px;
+    padding-bottom: 18px;
+
+    @media (max-width:1400px) {
+     min-width: initial;
+     padding: 0;
+  
+      &:nth-child(1) {
+        order: 5;
+      }
+      &:nth-child(2) {
+        grid-column: 1/-1;
+      }
+    }
+
+    &--title {
+      padding-top: 0px;
+      padding-bottom: 16px;
+      text-align: left;
+      font-size: 14px;
+      font-weight: 400;
+      @media (max-width:1400px) {
+        display: flex;
+        min-width: initial;
+        padding: 0;
+        &:nth-child(1) {
+          width: 1px;
+          min-width: initial;
+          height: 1px;
+          opacity: 0;
+          order: 4;
+          position: absolute;
+        }
+        &:nth-child(2) {
+          width: 1px;
+          min-width: initial;
+          height: 1px;
+          opacity: 0;
+          order: 5;
+          position: absolute;
+          font-size: 2px;
+        }
+      }
+    }
+  }
+}
